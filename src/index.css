@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    background-color: #040A18;
+    color: #F8FAFC;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #040A18;
+    letter-spacing: 0.01em;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #38BDF8;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle futuristic electric-blue ambient shadows & grid utilities */
+.electric-glow {
+  box-shadow: 0 0 40px -12px rgba(37, 99, 235, 0.45);
+}
+
+.electric-ring {
+  box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.25), 0 16px 40px -16px rgba(37, 99, 235, 0.35);
+}
+
+.navy-surface {
+  background-color: #071126;
+}
+
+.navy-elevated {
+  background-color: #0B1936;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

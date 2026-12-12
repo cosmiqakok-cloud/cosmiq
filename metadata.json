@@ -1,0 +1,6 @@
+{
+  "name": "Akok Mayol Portfolio",
+  "description": "Personal portfolio of Akok Mayol, a Cybersecurity student at the University of Juba specializing in digital security, Python programming, and modern web development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
